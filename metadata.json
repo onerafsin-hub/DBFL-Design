@@ -1,0 +1,6 @@
+{
+  "name": "DBDFL Design",
+  "description": "Profesyonel çevrimdışı dijital çizim, illüstrasyon ve tasarım stüdyosu — düşük gecikmeli S Pen desteği, fırça motoru, katmanlar ve AES-256 şifreleme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
